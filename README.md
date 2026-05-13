@@ -1,2 +1,2 @@
 # flow-timer
-Testing Claude Code features and integrations by creating this simple app.
+Simple bank-system for exercise the brain ;)
